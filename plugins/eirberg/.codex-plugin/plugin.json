@@ -1,0 +1,28 @@
+{
+  "name": "eirberg",
+  "version": "1.0.0+0d65f281b723",
+  "description": "Eirberg's skills, context and tools through Portal, connected to https://portal.vitverk.is/o/eirberg/mcp.",
+  "author": {
+    "name": "Eirberg"
+  },
+  "homepage": "https://portal.vitverk.is",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Eirberg",
+    "shortDescription": "Eirberg's skills and tools.",
+    "longDescription": "Eirberg's skills, context and tools through Portal, connected to https://portal.vitverk.is/o/eirberg/mcp.",
+    "developerName": "Eirberg",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://portal.vitverk.is",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Use the eirberg skill to check my Eirberg connection."
+    ]
+  }
+}

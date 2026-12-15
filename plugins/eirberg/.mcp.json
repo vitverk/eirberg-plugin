@@ -2,7 +2,7 @@
   "mcpServers": {
     "eirberg": {
       "type": "http",
-      "url": "https://mcp.eirberg.app/mcp"
+      "url": "https://portal.vitverk.is/o/eirberg/mcp"
     }
   }
 }

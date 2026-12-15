@@ -1,0 +1,14 @@
+{
+  "name": "eirberg",
+  "version": "1.0.0+0d65f281b723",
+  "description": "Eirberg's skills, context and tools through Portal, connected to https://portal.vitverk.is/o/eirberg/mcp.",
+  "author": {
+    "name": "Eirberg"
+  },
+  "homepage": "https://portal.vitverk.is",
+  "keywords": [
+    "eirberg",
+    "mcp",
+    "skills"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "eirberg",
+  "owner": {
+    "name": "Eirberg"
+  },
+  "metadata": {
+    "description": "Eirberg's skills, context and tools through Portal, connected to https://portal.vitverk.is/o/eirberg/mcp."
+  },
+  "plugins": [
+    {
+      "name": "eirberg",
+      "source": "./plugins/eirberg",
+      "description": "Eirberg's skills, context and tools through Portal, connected to https://portal.vitverk.is/o/eirberg/mcp."
+    }
+  ]
+}
