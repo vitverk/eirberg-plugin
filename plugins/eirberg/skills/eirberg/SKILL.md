@@ -26,6 +26,7 @@ Eirberg's skills in this plugin:
 - `portal-documents` (version 1): How to write a document with visuals (illustrations, comparisons, charts, demonstrations) in this organization's library, and how to use one that cannot be drawn here. Use before writing or organizing documents.
 - `portal-report` (version 1): Send feedback about this conversation to this organization's Feedback inbox. Use for an explicit request to report a problem, suggestion, success or evaluation.
 - `portal-sites` (version 1): How to write and publish a site in this organization's look: the style kit's structure and classes, icons, charts, data from tools, built-in forms and the publishing steps. Use before writing, changing or publishing a site.
+- `vorustjornun` (version 1): Notaðu þegar starfsfólk Eirbergs eða Stuðlabergs biður um vörustjórnun, skrifar /vorustjornun með eða án verkefnis eða vill finna, stofna, tengja, leiðrétta eða yfirfara stærðartöflur á vörum.
 
 Eirberg may have published newer versions or new skills since. Call `skill_list` (through
 `tools_read`) before following one of these, and when it shows a newer version, or a skill that
