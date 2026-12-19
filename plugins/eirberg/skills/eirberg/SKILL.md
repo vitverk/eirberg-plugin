@@ -23,11 +23,11 @@ may add a prefix, so match each tool by the end of its name.
 
 Eirberg's skills in this plugin:
 
-- `eirberg-skills` (version 7): Hjálpaðu starfsfólki Eirbergs að greina tímafrek handvirk verkefni, sýna hvernig verk eru unnin, kanna hvað má einfalda eða sjálfvirknivæða, finna og læra að nota færni (skills), breyta endurteknu verkefni í skipun, móta kennslu og framkvæmd út frá sama dæmi, búa til eða bæta skill, prófa drög og leggja til að persónuleg færni nýtist fleirum. Notaðu líka þegar spurt er „hvað eru skills og hvernig byrja ég?“, „er þegar til skill fyrir þetta?“ eða „hvernig kenni ég aðstoðarmanninum þetta?“
+- `eirberg-skills` (version 10): Hjálpaðu starfsfólki Eirbergs að greina tímafrek handvirk verkefni, sýna hvernig verk eru unnin, kanna hvað má einfalda eða sjálfvirknivæða, finna og læra að nota færni (skills), breyta endurteknu verkefni í skipun, móta kennslu og framkvæmd út frá sama dæmi, búa til eða bæta skill, prófa drög og leggja til að persónuleg færni nýtist fleirum. Notaðu líka þegar spurt er „hvað eru skills og hvernig byrja ég?“, „er þegar til skill fyrir þetta?“ eða „hvernig kenni ég aðstoðarmanninum þetta?“
 - `portal-documents` (version 1): How to write a document with visuals (illustrations, comparisons, charts, demonstrations) in this organization's library, and how to use one that cannot be drawn here. Use before writing or organizing documents.
 - `portal-report` (version 1): Send feedback about this conversation to this organization's Feedback inbox. Use for an explicit request to report a problem, suggestion, success or evaluation.
 - `portal-sites` (version 1): How to write and publish a site in this organization's look: the style kit's structure and classes, icons, charts, data from tools, built-in forms and the publishing steps. Use before writing, changing or publishing a site.
-- `vorustjornun` (version 3): Notaðu þegar starfsfólk Eirbergs eða Stuðlabergs biður um vörustjórnun, skrifar /vorustjornun með eða án verkefnis eða vill finna, stofna, tengja, leiðrétta eða yfirfara stærðartöflur á vörum eða kanna og laga birtingu vörumerkja, vörumerkjasíðna og lógóa á vefnum.
+- `vorustjornun` (version 6): Notaðu þegar starfsfólk Eirbergs eða Stuðlabergs biður um vörustjórnun, skrifar /vorustjornun með eða án verkefnis eða vill læra á stærðartöflur, finna, stofna, tengja, leiðrétta eða yfirfara stærðartöflur á vörum eða kanna og laga birtingu vörumerkja, vörumerkjasíðna og lógóa á vefnum.
 
 Eirberg may have published newer versions or new skills since. Call `skill_list` (through
 `tools_read`) before following one of these, and when it shows a newer version, or a skill that

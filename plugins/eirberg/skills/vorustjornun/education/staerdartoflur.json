@@ -1,0 +1,33 @@
+{
+  "title": "Ein stærðartafla fyrir margar vörur",
+  "intro": "Þú þarft ekki að setja skjáskot inn á hverja vöru. Nefndu vörumerkið eða sendu mér töflu birgjans. Ég kanna hvað er þegar til og hvaða vörur taflan á við um.",
+  "request": "Setjum upp stærðartöflur fyrir Vivobarefoot.",
+  "compare": [
+    ["Finna gögn frá birgi", "Ég leita að staðfestri heimild fyrir rétta gerð."],
+    [
+      "Setja töfluna upp í Excel",
+      "Ég ber gögnin saman við töflur sem eru til og undirbý grunntöflu ef þarf."
+    ],
+    [
+      "Hlaða upp mynd á hverja vöru",
+      "Ég athuga gerðir og stærðir og get tengt eintak töflunnar við hverja viðeigandi vöru."
+    ],
+    [
+      "Opna allar vörurnar",
+      "Ég staðfesti tengingar og sýni þér frávik og tengla á vörur til skoðunar."
+    ]
+  ],
+  "sample": "Tvær vörur fengu töfluna. Ein bíður yfirferðar því stærð 39 vantar. Hér sérðu hluta af töflunni sem viðskiptavinur gæti opnað á vörusíðunni.",
+  "table": [
+    ["EU", "UK", "Fótlengd (cm)"],
+    ["36", "3", "22,5"],
+    ["37", "4", "23,2"],
+    ["38", "5", "24,0"]
+  ],
+  "tips": [
+    "Grunntaflan birtist fyrst á birtri vörusíðu þegar eintak er tengt við vöruna. Eldri skjáskot hverfa ekki sjálfkrafa.",
+    "Stærðarbilið eitt dugar ekki. Ég athuga líka gerð, snið og markhóp. Ef heimild vantar bið ég þig um gögnin.",
+    "Breyting á grunntöflu getur haft áhrif á sérsniðin eintök í báðum verslunum. Þú getur líka beðið um leiðréttingu á einni vöru."
+  ],
+  "trial": "Hvaða stærðartöflur eru til fyrir Vivobarefoot og hvaða vörur tengjast þeim? Skoðaðu bara og breyttu engu."
+}
